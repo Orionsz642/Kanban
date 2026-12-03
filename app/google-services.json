@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "521951909899",
+    "project_id": "kanban-b8076",
+    "storage_bucket": "kanban-b8076.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521951909899:android:30e6cf8cb763507d3f0f0e",
+        "android_client_info": {
+          "package_name": "com.orionsz642.kanban"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNJXcTcOHGoYpQx9TdnJwaYS_rGr4qzhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
